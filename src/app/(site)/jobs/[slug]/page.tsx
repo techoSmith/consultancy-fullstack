@@ -221,7 +221,7 @@ export default async function JobDetailPage({ params }: Params) {
                       "Attach a PDF, DOC or DOCX resume under 5 MB.",
                       "Your resume is stored privately and shared only for this application.",
                       "A consultant reviews every application before shortlisting.",
-                      "Vervanta Solutions never charges candidates at any stage.",
+                      "Consultancy Solutions never charges candidates at any stage.",
                     ].map((item) => (
                       <li key={item} className="flex items-start gap-2 text-[0.82rem] leading-relaxed text-ink-soft">
                         <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-brand-500" aria-hidden="true" />

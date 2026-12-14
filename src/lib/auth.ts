@@ -5,7 +5,7 @@ import { cache } from "react";
 import bcrypt from "bcryptjs";
 import { prisma } from "@/lib/prisma";
 
-export const SESSION_COOKIE = "vervanta_session";
+export const SESSION_COOKIE = "consultancy_session";
 const SESSION_TTL_MS = 1000 * 60 * 60 * 8; // 8 hours
 
 export type SessionUser = {

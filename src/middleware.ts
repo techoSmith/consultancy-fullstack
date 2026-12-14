@@ -1,6 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 
-const SESSION_COOKIE = "vervanta_session";
+const SESSION_COOKIE = "consultancy_session";
 
 /**
  * First-line guard for the administration area.

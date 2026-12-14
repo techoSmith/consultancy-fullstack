@@ -49,7 +49,7 @@ export function HomeHero() {
             </h1>
 
             <p className="mt-6 max-w-xl text-[1.03rem] leading-relaxed text-ink-soft">
-              Vervanta Solutions delivers reliable IT and Non-IT recruitment, staffing and workforce
+              Consultancy Solutions delivers reliable IT and Non-IT recruitment, staffing and workforce
               solutions to help organisations find the right people and achieve sustainable growth.
             </p>
 

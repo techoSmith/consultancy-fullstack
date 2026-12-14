@@ -1,6 +1,6 @@
-# Vervanta Solutions — Corporate Website
+# Consultancy Solutions — Corporate Website
 
-Production-ready marketing and recruitment website for **Vervanta Solutions** (IT & Non-IT
+Production-ready marketing and recruitment website for **Consultancy Solutions** (IT & Non-IT
 recruitment, staffing and HR consultancy, India).
 
 Built with **Next.js 15 (App Router) + TypeScript + Tailwind CSS**, backed by **SQLite via
@@ -95,7 +95,7 @@ cp .env.example .env          # macOS / Linux
 
 # 3. Set at least these two values in .env
 #    DATABASE_URL="file:./dev.db"
-#    SEED_ADMIN_EMAIL="admin@vervantasolutions.com"
+#    SEED_ADMIN_EMAIL="admin@consultancysolutions.com"
 #    SEED_ADMIN_PASSWORD="<a strong password of 10+ characters>"
 
 # 4. Create the database, generate the client and seed the first administrator
@@ -274,7 +274,7 @@ public HTTPS URL — it is used for canonical links, the sitemap and Open Graph 
 
 ### 3. Database
 
-**SQLite (default)** — set `DATABASE_URL="file:./data/vervanta.db"` and make sure the directory is
+**SQLite (default)** — set `DATABASE_URL="file:./data/consultancy.db"` and make sure the directory is
 on a **persistent volume**. The file lives outside the deployment bundle, so a redeploy will not
 lose data as long as the volume is attached.
 

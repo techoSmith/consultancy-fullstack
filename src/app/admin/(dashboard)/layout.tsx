@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: {
     default: "Administration",
-    template: "%s | Vervanta Admin",
+    template: "%s | Consultancy Admin",
   },
   robots: { index: false, follow: false, nocache: true },
 };

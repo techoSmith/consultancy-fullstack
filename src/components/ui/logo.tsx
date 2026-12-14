@@ -17,7 +17,7 @@ export function LogoMark({ variant = "dark", className }: { variant?: "dark" | "
       viewBox="0 0 40 40"
       className={cn("h-9 w-9", className)}
       role="img"
-      aria-label="Vervanta Solutions monogram"
+      aria-label="Consultancy Solutions monogram"
     >
       <path d="M4 6h8.6l7.4 15.2L27.4 6H36L22.9 34h-5.8L4 6Z" fill={primary} />
       <path d="M18.6 22.2 22.9 34h5.8l-4.3-11.8h-5.8Z" fill={accent} />
@@ -36,7 +36,7 @@ export function Logo({ variant = "dark", className, href = "/", compact = false 
             variant === "light" ? "text-white" : "text-navy",
           )}
         >
-          VERVANTA
+          CONSULTANCY
         </span>
         {!compact && (
           <span
@@ -58,7 +58,7 @@ export function Logo({ variant = "dark", className, href = "/", compact = false 
     <Link
       href={href}
       className="rounded-sm outline-none focus-visible:ring-2 focus-visible:ring-brand-400 focus-visible:ring-offset-2"
-      aria-label="Vervanta Solutions — home"
+      aria-label="Consultancy Solutions — home"
     >
       {content}
     </Link>

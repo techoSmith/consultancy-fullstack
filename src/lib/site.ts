@@ -15,12 +15,12 @@ const env = {
 };
 
 export const site = {
-  name: "Vervanta Solutions",
-  shortName: "Vervanta",
-  legalName: "Vervanta Solutions",
+  name: "Consultancy Solutions",
+  shortName: "Consultancy",
+  legalName: "Consultancy Solutions",
   tagline: "Connecting talent. Empowering businesses.",
   description:
-    "Vervanta Solutions is an IT and Non-IT recruitment, staffing and workforce consultancy working with organisations across India to hire the right people, at the right time.",
+    "Consultancy Solutions is an IT and Non-IT recruitment, staffing and workforce consultancy working with organisations across India to hire the right people, at the right time.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
   locale: "en_IN",
   contact: {

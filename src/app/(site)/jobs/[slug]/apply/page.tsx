@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   return {
     title: job ? `Apply — ${job.title}` : "Apply",
     description: job
-      ? `Submit your application for ${job.title} at ${job.location} with Vervanta Solutions.`
+      ? `Submit your application for ${job.title} at ${job.location} with Consultancy Solutions.`
       : undefined,
     robots: { index: false, follow: true },
     alternates: { canonical: `/jobs/${slug}/apply` },
@@ -138,7 +138,7 @@ export default async function ApplyPage({ params }: Params) {
                   No payment is ever required
                 </p>
                 <p className="mt-1.5 text-[0.75rem] leading-relaxed text-amber-800">
-                  Vervanta Solutions does not charge candidates for applications, interviews or
+                  Consultancy Solutions does not charge candidates for applications, interviews or
                   placement.
                 </p>
               </div>

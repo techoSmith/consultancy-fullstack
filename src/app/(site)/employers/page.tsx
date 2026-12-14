@@ -18,7 +18,7 @@ import { employmentTypes } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Hire Talent | Employer Recruitment Services",
   description:
-    "Share a hiring requirement with Vervanta Solutions. IT and Non-IT recruitment, permanent and contract staffing, executive search and volume hiring across India.",
+    "Share a hiring requirement with Consultancy Solutions. IT and Non-IT recruitment, permanent and contract staffing, executive search and volume hiring across India.",
   alternates: { canonical: "/employers" },
 };
 

@@ -10,7 +10,7 @@ import { services, serviceCategories } from "@/lib/content/services";
 export const metadata: Metadata = {
   title: "Recruitment, Staffing and HR Services",
   description:
-    "Explore Vervanta Solutions' recruitment services: IT and Non-IT recruitment, executive search, permanent and contract staffing, volume hiring, RPO and HR consulting.",
+    "Explore Consultancy Solutions' recruitment services: IT and Non-IT recruitment, executive search, permanent and contract staffing, volume hiring, RPO and HR consulting.",
   alternates: { canonical: "/services" },
 };
 

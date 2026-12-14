@@ -130,7 +130,7 @@ export async function notifyTeam(subject: string, lines: string[], replyTo?: str
 
   const result = await queueEmail({
     to: recipient,
-    subject: `[Vervanta website] ${subject}`,
+    subject: `[Consultancy website] ${subject}`,
     body: lines.join("\n"),
     replyTo,
   });

@@ -1,4 +1,4 @@
-// Vervanta Solutions — data model
+// Consultancy Solutions — data model
 // SQLite is used for zero-configuration local development and single-server
 // deployments. Switching to PostgreSQL only requires changing `provider`
 // and the DATABASE_URL environment variable.

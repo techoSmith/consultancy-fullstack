@@ -46,9 +46,9 @@ export function AboutIntro() {
           <div className="order-1 lg:order-2">
             <Reveal>
               <SectionHeading
-                eyebrow="About Vervanta"
+                eyebrow="About Consultancy"
                 title="A recruitment partner built around clarity, not volume."
-                description="Vervanta Solutions works with organisations that need hiring to be predictable. We take the time to understand the role, the team and the market before we begin — because a well-set brief produces better shortlists than a large one."
+                description="Consultancy Solutions works with organisations that need hiring to be predictable. We take the time to understand the role, the team and the market before we begin — because a well-set brief produces better shortlists than a large one."
               />
             </Reveal>
 
@@ -216,7 +216,7 @@ export function WhySection() {
         <div className="grid gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:items-start lg:gap-16">
           <Reveal>
             <SectionHeading
-              eyebrow="Why Vervanta"
+              eyebrow="Why Consultancy"
               title="Reliable hiring starts with fewer assumptions."
               description="We are deliberate about the roles we accept, honest about the market, and accountable for the process from briefing to joining."
             />

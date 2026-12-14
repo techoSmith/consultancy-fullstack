@@ -124,7 +124,7 @@ export function JobApplicationForm({ jobId, jobTitle }: { jobId: string; jobTitl
         required
         label={
           <>
-            I consent to Vervanta Solutions processing my application and sharing my profile with the hiring
+            I consent to Consultancy Solutions processing my application and sharing my profile with the hiring
             organisation for this role. I have read the{" "}
             <a href="/candidate-consent" className="font-semibold text-brand-700 underline decoration-brand-300 underline-offset-2">
               candidate data consent
@@ -141,7 +141,7 @@ export function JobApplicationForm({ jobId, jobTitle }: { jobId: string; jobTitl
       <div className="flex flex-col gap-3 border-t border-line pt-5 sm:flex-row sm:items-center sm:justify-between">
         <p className="flex items-start gap-2 text-[0.75rem] leading-relaxed text-ink-muted">
           <Icon name="ShieldCheck" size={13} className="mt-0.5 shrink-0" />
-          Vervanta Solutions never charges candidates for applying or placement.
+          Consultancy Solutions never charges candidates for applying or placement.
         </p>
         <SubmitButton loading={state.status === "submitting"} loadingText="Submitting application…">
           Submit Application

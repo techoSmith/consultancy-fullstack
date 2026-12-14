@@ -8,7 +8,7 @@ export function WhatsAppButton() {
   if (!digits) return null;
 
   const message = encodeURIComponent(
-    "Hello Vervanta Solutions, I would like to know more about your recruitment services.",
+    "Hello Consultancy Solutions, I would like to know more about your recruitment services.",
   );
 
   return (
@@ -16,7 +16,7 @@ export function WhatsAppButton() {
       href={`https://wa.me/${digits}?text=${message}`}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Chat with Vervanta Solutions on WhatsApp"
+      aria-label="Chat with Consultancy Solutions on WhatsApp"
       className="group fixed bottom-5 right-5 z-40 inline-flex h-12 w-12 items-center justify-center rounded-full bg-[#128C7E] text-white shadow-lift transition-transform hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#128C7E]"
     >
       <svg viewBox="0 0 24 24" className="h-6 w-6" fill="currentColor" aria-hidden="true">

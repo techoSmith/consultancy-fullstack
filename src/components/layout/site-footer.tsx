@@ -14,7 +14,7 @@ const legalLinks = [
 ];
 
 const companyLinks = [
-  { href: "/about", label: "About Vervanta" },
+  { href: "/about", label: "About Consultancy" },
   { href: "/employers", label: "For Employers" },
   { href: "/candidates", label: "For Candidates" },
   { href: "/jobs", label: "Open Positions" },
@@ -131,7 +131,7 @@ export function SiteFooter() {
         </div>
 
         <p className="mt-6 max-w-4xl text-[0.72rem] leading-relaxed text-navy-400">
-          Vervanta Solutions does not charge candidates for registration, resume submission or
+          Consultancy Solutions does not charge candidates for registration, resume submission or
           placement. If anyone requests payment in our name, please report it through the contact
           page. Website content marked as a placeholder is awaiting verified company information.
         </p>

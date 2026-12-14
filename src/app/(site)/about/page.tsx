@@ -11,9 +11,9 @@ import { photos, unsplash } from "@/lib/images";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "About Vervanta Solutions",
+  title: "About Consultancy Solutions",
   description:
-    "Vervanta Solutions is an IT and Non-IT recruitment, staffing and workforce consultancy working with organisations across India. Learn about our mission, values and approach.",
+    "Consultancy Solutions is an IT and Non-IT recruitment, staffing and workforce consultancy working with organisations across India. Learn about our mission, values and approach.",
   alternates: { canonical: "/about" },
 };
 
@@ -40,7 +40,7 @@ export default function AboutPage() {
       <PageHeader
         eyebrow="About us"
         title="A consultancy built for hiring that has to work."
-        description="Vervanta Solutions connects organisations with the people they need to grow, and helps professionals find roles where they can contribute for longer than a probation period."
+        description="Consultancy Solutions connects organisations with the people they need to grow, and helps professionals find roles where they can contribute for longer than a probation period."
         breadcrumbs={[{ href: "/", label: "Home" }, { label: "About" }]}
       />
 
@@ -55,7 +55,7 @@ export default function AboutPage() {
               />
               <div className="mt-5 space-y-4 text-[0.95rem] leading-relaxed text-ink-soft">
                 <p>
-                  Vervanta Solutions was established to bring more discipline to recruitment: a clear
+                  Consultancy Solutions was established to bring more discipline to recruitment: a clear
                   brief, an honest market view and a process both the employer and the candidate can
                   follow. We are a consultancy, not a resume marketplace — the person who briefs the
                   role is accountable for the search.
@@ -302,7 +302,7 @@ export default function AboutPage() {
         eyebrow="Work with us"
         title="A conversation is the quickest way to know if we are a fit."
         description="Tell us about the role or the move you are considering. We will be direct about what we can and cannot help with."
-        primary={{ href: "/contact", label: "Contact Vervanta" }}
+        primary={{ href: "/contact", label: "Contact Consultancy" }}
         secondary={{ href: "/services", label: "Explore services" }}
       />
     </>

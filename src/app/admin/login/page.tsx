@@ -46,7 +46,7 @@ export default async function AdminLoginPage({
             Restricted area
           </p>
           <h1 className="mt-3 font-display text-[2rem] font-bold leading-tight text-white">
-            Vervanta Solutions administration
+            Consultancy Solutions administration
           </h1>
           <p className="mt-4 text-[0.92rem] leading-relaxed text-navy-100">
             This area manages enquiries, candidates, applications, job postings and site content. Access

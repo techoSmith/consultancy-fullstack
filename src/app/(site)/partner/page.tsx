@@ -12,7 +12,7 @@ import { partnerTypes } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Partner With Us | Recruitment Partnerships",
   description:
-    "Collaborate with Vervanta Solutions as an independent recruiter, agency, freelance talent partner or business referral partner. Terms are documented in writing before any mandate is shared.",
+    "Collaborate with Consultancy Solutions as an independent recruiter, agency, freelance talent partner or business referral partner. Terms are documented in writing before any mandate is shared.",
   alternates: { canonical: "/partner" },
 };
 

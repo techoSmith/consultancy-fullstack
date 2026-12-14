@@ -148,7 +148,7 @@ export function CandidateForm({ variant = "full" }: { variant?: "full" | "compac
         required
         label={
           <>
-            I consent to Vervanta Solutions storing my profile and resume, and contacting me about relevant
+            I consent to Consultancy Solutions storing my profile and resume, and contacting me about relevant
             opportunities. I have read the{" "}
             <a href="/candidate-consent" className="font-semibold text-brand-700 underline decoration-brand-300 underline-offset-2">
               candidate data consent

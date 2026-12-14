@@ -124,7 +124,7 @@ export const candidateFaqs = [
   {
     question: "Is there a fee for candidates?",
     answer:
-      "No. Vervanta Solutions does not charge candidates for registration, resume submission or placement. If anyone claiming to represent us asks you for money, please report it through the contact page immediately.",
+      "No. Consultancy Solutions does not charge candidates for registration, resume submission or placement. If anyone claiming to represent us asks you for money, please report it through the contact page immediately.",
   },
   {
     question: "How do I apply for a role?",
@@ -277,7 +277,7 @@ export const partnerFaqs = [
       "Partners may only process candidate data for the agreed mandate, under a lawful basis and with candidate consent. Data must not be reused for other roles or shared further without written approval.",
   },
   {
-    question: "Can I represent Vervanta Solutions publicly?",
+    question: "Can I represent Consultancy Solutions publicly?",
     answer:
       "No. Partners may not use our name, logo or brand materials in marketing or communications without prior written approval. Candidate-facing communication about a mandate is agreed in advance.",
   },

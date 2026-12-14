@@ -12,7 +12,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Contact Vervanta Solutions about a hiring requirement, a job application, a partnership or a general question. Use the form or the contact details published on this page.",
+    "Contact Consultancy Solutions about a hiring requirement, a job application, a partnership or a general question. Use the form or the contact details published on this page.",
   alternates: { canonical: "/contact" },
 };
 
@@ -138,7 +138,7 @@ export default function ContactPage() {
                     requested as part of a formal process. We will tell you what is needed and why.
                   </p>
                   <p className="mt-3 text-[0.78rem] leading-relaxed text-ink-muted">
-                    Vervanta Solutions does not charge candidates. If you receive a payment request in our
+                    Consultancy Solutions does not charge candidates. If you receive a payment request in our
                     name, report it here and do not pay.
                   </p>
                 </div>

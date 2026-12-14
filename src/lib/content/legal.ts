@@ -13,7 +13,7 @@ export type LegalDocument = {
   sections: LegalSection[];
 };
 
-const ENTITY = "Vervanta Solutions";
+const ENTITY = "Consultancy Solutions";
 const CONTACT_REF =
   "the contact details published on our Contact page";
 
@@ -22,7 +22,7 @@ export const legalDocuments: LegalDocument[] = [
     slug: "privacy-policy",
     title: "Privacy Policy",
     metaDescription:
-      "How Vervanta Solutions collects, uses, stores and protects personal information submitted through this website.",
+      "How Consultancy Solutions collects, uses, stores and protects personal information submitted through this website.",
     status: "Draft prepared for legal review. Placeholder entity details must be completed before publication.",
     intro: `${ENTITY} respects the privacy of employers, candidates, partners and visitors. This policy explains what information we collect through this website, why we collect it, how it is stored and the choices available to you. It applies to this website and to enquiries and applications submitted through it.`,
     sections: [
@@ -104,7 +104,7 @@ export const legalDocuments: LegalDocument[] = [
     slug: "terms-and-conditions",
     title: "Terms & Conditions",
     metaDescription:
-      "The terms governing use of the Vervanta Solutions website and the recruitment services described on it.",
+      "The terms governing use of the Consultancy Solutions website and the recruitment services described on it.",
     status: "Draft prepared for legal review. Commercial terms must be confirmed by the company before publication.",
     intro: `These terms govern your use of the ${ENTITY} website. By using this site, you agree to these terms. If you do not agree, please do not use the site. Separate written agreements govern recruitment engagements and take precedence over these website terms.`,
     sections: [
@@ -182,7 +182,7 @@ export const legalDocuments: LegalDocument[] = [
     slug: "cookie-policy",
     title: "Cookie Policy",
     metaDescription:
-      "The cookies used by the Vervanta Solutions website, what they do and how you can control them.",
+      "The cookies used by the Consultancy Solutions website, what they do and how you can control them.",
     status: "Draft prepared for legal review.",
     intro:
       "This policy explains how cookies are used on this website. Cookies are small text files placed on your device that help a website function and remember information between visits.",
@@ -221,10 +221,10 @@ export const legalDocuments: LegalDocument[] = [
     slug: "candidate-consent",
     title: "Candidate Data Consent",
     metaDescription:
-      "How candidate consent is collected and how your resume and profile are used by Vervanta Solutions.",
+      "How candidate consent is collected and how your resume and profile are used by Consultancy Solutions.",
     status: "Draft prepared for legal review. Consent wording must be approved before going live.",
     intro:
-      "This page explains, in plain language, what you are agreeing to when you submit a resume or candidate profile to Vervanta Solutions.",
+      "This page explains, in plain language, what you are agreeing to when you submit a resume or candidate profile to Consultancy Solutions.",
     sections: [
       {
         heading: "What you are consenting to",

@@ -13,7 +13,7 @@ import { prisma } from "@/lib/prisma";
 export const metadata: Metadata = {
   title: "Find Jobs & Submit Your Resume",
   description:
-    "Register your profile with Vervanta Solutions. Submit your resume securely for IT and Non-IT roles across India. No fees for candidates at any stage.",
+    "Register your profile with Consultancy Solutions. Submit your resume securely for IT and Non-IT roles across India. No fees for candidates at any stage.",
   alternates: { canonical: "/candidates" },
 };
 
@@ -169,7 +169,7 @@ export default async function CandidatesPage() {
                     Protect yourself from recruitment fraud
                   </p>
                   <p className="mt-1.5 text-[0.76rem] leading-relaxed text-amber-800">
-                    Vervanta Solutions will never ask a candidate for a registration fee, security
+                    Consultancy Solutions will never ask a candidate for a registration fee, security
                     deposit or payment for a job offer. If you receive such a request in our name,
                     report it through the contact page.
                   </p>

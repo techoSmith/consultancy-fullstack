@@ -6,7 +6,7 @@ const prisma = new PrismaClient();
 async function main() {
   const email = process.env.SEED_ADMIN_EMAIL?.trim().toLowerCase();
   const password = process.env.SEED_ADMIN_PASSWORD;
-  const name = process.env.SEED_ADMIN_NAME?.trim() || "Vervanta Administrator";
+  const name = process.env.SEED_ADMIN_NAME?.trim() || "Consultancy Administrator";
 
   if (!email || !password) {
     throw new Error(

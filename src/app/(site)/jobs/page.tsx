@@ -13,7 +13,7 @@ import { pluralize } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "Current Job Openings",
   description:
-    "Browse current job openings with Vervanta Solutions across IT, Non-IT, engineering, finance, healthcare and operations roles in India. Apply directly with your resume.",
+    "Browse current job openings with Consultancy Solutions across IT, Non-IT, engineering, finance, healthcare and operations roles in India. Apply directly with your resume.",
   alternates: { canonical: "/jobs" },
 };
 
@@ -276,7 +276,7 @@ export default async function JobsPage({ searchParams }: { searchParams: SearchP
               </Reveal>
 
               <p className="mt-5 text-[0.75rem] leading-relaxed text-ink-muted">
-                Vervanta Solutions never charges candidates for applications, registration or placement.
+                Consultancy Solutions never charges candidates for applications, registration or placement.
                 If you are asked to pay for a role advertised in our name, please{" "}
                 <Link href="/contact" className="font-semibold text-brand-700 underline underline-offset-2">
                   report it to us

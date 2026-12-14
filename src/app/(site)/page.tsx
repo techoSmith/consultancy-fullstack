@@ -12,9 +12,9 @@ import { Icon } from "@/components/ui/icon";
 import { Container } from "@/components/ui/section";
 
 export const metadata: Metadata = {
-  title: "Vervanta Solutions | IT & Non-IT Recruitment and Staffing in India",
+  title: "Consultancy Solutions | IT & Non-IT Recruitment and Staffing in India",
   description:
-    "Vervanta Solutions provides IT and Non-IT recruitment, staffing, executive search and workforce solutions across India. Submit a hiring requirement or your resume.",
+    "Consultancy Solutions provides IT and Non-IT recruitment, staffing, executive search and workforce solutions across India. Submit a hiring requirement or your resume.",
   alternates: { canonical: "/" },
 };
 

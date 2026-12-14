@@ -9,7 +9,7 @@ import { industries } from "@/lib/content/industries";
 export const metadata: Metadata = {
   title: "Industries We Serve",
   description:
-    "Vervanta Solutions recruits across IT, ITES, banking, healthcare, manufacturing, engineering, education, retail, telecom, logistics, BPO, sales and hospitality.",
+    "Consultancy Solutions recruits across IT, ITES, banking, healthcare, manufacturing, engineering, education, retail, telecom, logistics, BPO, sales and hospitality.",
   alternates: { canonical: "/industries" },
 };
 

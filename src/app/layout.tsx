@@ -19,8 +19,8 @@ const display = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Vervanta Solutions | IT & Non-IT Recruitment and Staffing in India",
-    template: "%s | Vervanta Solutions",
+    default: "Consultancy Solutions | IT & Non-IT Recruitment and Staffing in India",
+    template: "%s | Consultancy Solutions",
   },
   description: site.description,
   applicationName: site.name,
@@ -43,12 +43,12 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: site.url,
     siteName: site.name,
-    title: "Vervanta Solutions | IT & Non-IT Recruitment and Staffing in India",
+    title: "Consultancy Solutions | IT & Non-IT Recruitment and Staffing in India",
     description: site.description,
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vervanta Solutions | Recruitment, Staffing and Talent Acquisition",
+    title: "Consultancy Solutions | Recruitment, Staffing and Talent Acquisition",
     description: site.description,
   },
   robots: {
