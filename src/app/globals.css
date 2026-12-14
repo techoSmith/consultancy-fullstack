@@ -1,0 +1,181 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --header-offset: 7.5rem;
+  }
+
+  * {
+    border-color: theme("colors.line");
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6.5rem;
+  }
+
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+    font-feature-settings: "cv11", "ss01";
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    @apply bg-brand-100 text-navy-900;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display text-navy;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-brand-500 ring-offset-2 ring-offset-white;
+  }
+
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
+
+  @media (min-width: 640px) {
+    input,
+    select,
+    textarea {
+      font-size: 0.925rem;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+}
+
+@layer components {
+  .reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition:
+      opacity 0.65s cubic-bezier(0.22, 0.61, 0.36, 1),
+      transform 0.65s cubic-bezier(0.22, 0.61, 0.36, 1);
+    will-change: opacity, transform;
+  }
+
+  .reveal[data-visible="true"] {
+    opacity: 1;
+    transform: none;
+    will-change: auto;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reveal {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
+
+  .surface-card {
+    @apply rounded-lg border border-line bg-white shadow-card;
+  }
+
+  .link-underline {
+    @apply relative inline-flex items-center gap-1.5 font-semibold text-brand-700 transition-colors hover:text-brand-800;
+  }
+
+  .link-underline::after {
+    content: "";
+    @apply absolute -bottom-0.5 left-0 h-px w-full origin-left scale-x-0 bg-current transition-transform duration-300;
+  }
+
+  .link-underline:hover::after,
+  .link-underline:focus-visible::after {
+    @apply scale-x-100;
+  }
+
+  .prose-legal {
+    @apply text-[0.95rem] leading-relaxed text-ink-soft;
+  }
+
+  .prose-legal h2 {
+    @apply mt-10 font-display text-[1.25rem] font-semibold text-navy;
+  }
+
+  .prose-legal h2:first-child {
+    @apply mt-0;
+  }
+
+  .prose-legal p {
+    @apply mt-3.5;
+  }
+
+  .prose-legal ul {
+    @apply mt-3.5 space-y-2 pl-5;
+  }
+
+  .prose-legal li {
+    @apply relative;
+  }
+
+  .prose-legal li::before {
+    content: "";
+    @apply absolute -left-4 top-[0.6em] h-1.5 w-1.5 rounded-full bg-brand-400;
+  }
+
+  .prose-legal a {
+    @apply font-semibold text-brand-700 underline decoration-brand-300 underline-offset-2 hover:text-brand-800;
+  }
+
+  .admin-table {
+    @apply w-full border-collapse text-left text-sm;
+  }
+
+  .admin-table thead th {
+    @apply border-b border-line bg-sky-pale px-4 py-3 text-[0.7rem] font-semibold uppercase tracking-[0.08em] text-ink-muted;
+  }
+
+  .admin-table tbody td {
+    @apply border-b border-line px-4 py-3 align-top text-ink-soft;
+  }
+
+  .admin-table tbody tr:hover {
+    @apply bg-sky-pale/60;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .grid-lines {
+    background-image:
+      linear-gradient(to right, rgba(16, 43, 70, 0.055) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(16, 43, 70, 0.055) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+
+  .mask-fade-b {
+    mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+  }
+}
